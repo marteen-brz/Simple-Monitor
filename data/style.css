@@ -1,0 +1,118 @@
+/*
+ * The whole look of the app. The first rule drops every style of the toolkit's own theme,
+ * so what is not written here does not exist. Colours come from light.css and dark.css.
+ */
+* { all: unset; }
+
+window { color: @ink; font-family: "Inter Variable", "Inter", sans-serif; font-size: 16px; font-weight: 500; }
+window.csd { border-radius: 14px; box-shadow: 0 0 0 1px @line_strong, 0 12px 40px alpha(black, .28); margin: 0; }
+window.csd:backdrop { box-shadow: 0 0 0 1px @line_strong, 0 6px 20px alpha(black, .18); }
+window.csd.maximized, window.csd.fullscreen { border-radius: 0; box-shadow: none; }
+.root { background: @canvas; border-radius: 14px; }
+.maximized .root, .fullscreen .root, .tiled .root, .solid-csd .root { border-radius: 0; }
+
+image { -gtk-icon-style: symbolic; -gtk-icon-size: 20px; }
+image.app { -gtk-icon-style: regular; -gtk-icon-size: 22px; }
+/* a parent of the focused widget also counts as focused here, so name the widgets */
+button:focus-visible, listview > row:focus-visible { outline: 2px solid @accent; outline-offset: -2px; }
+selection { background: alpha(@accent, .4); }
+
+/* window lights */
+.lights { border-spacing: 9px; margin-right: 10px; }
+.light { min-width: 14px; min-height: 14px; border-radius: 7px; }
+.light image { -gtk-icon-size: 10px; color: alpha(black, .65); opacity: 0; }
+.lights:hover .light image, .light:focus-visible image { opacity: 1; }
+.light.close { background: #ff5f57; }
+.light.minimize { background: #febc2e; }
+.light.maximize { background: #28c840; }
+window:backdrop .light { background: @line_strong; }
+
+/* sidebar */
+.top { min-height: 36px; padding: 8px 8px 8px 16px; }
+.tool { min-width: 32px; min-height: 32px; border-radius: 6px; color: @ink_subtle; }
+.tool:hover { background: @nav_on; color: @ink; }
+.tool.on { background: @nav_on; color: @ink; }
+.nav { padding: 0 8px 8px; }
+.nav .item { min-height: 34px; padding: 0 8px; margin-bottom: 1px; border-radius: 6px; color: @ink_subtle; }
+.nav .item box { border-spacing: 10px; }
+.nav .item:hover { background: @nav_hover; color: @ink; }
+.nav .item:checked { background: @nav_on; color: @ink; }
+.nav .heading { font-size: 14px; color: @ink_subtle; margin: 18px 8px 4px; }
+.nav .value { font-size: 14px; font-feature-settings: "tnum"; color: @ink_subtle; }
+.nav .value.warm { color: @amber; }
+.nav .value.hot { color: @red; }
+
+/* main panel */
+.panel { background: @panel; border: 1px solid @line; border-radius: 12px; margin: 8px 8px 8px 0; }
+.wide .panel { margin-left: 8px; }
+.bar { min-height: 48px; padding: 0 8px 0 16px; border-bottom: 1px solid @line; }
+.bar .count { font-size: 13px; color: @ink_subtle; margin-left: 8px; }
+.bar .count.warn { color: @amber; }
+.find { padding: 8px; border-bottom: 1px solid @line; }
+.find entry { min-height: 32px; padding: 0 10px; border: 1px solid @line_strong; border-radius: 8px; background: @card; caret-color: @accent; }
+.find entry:focus-within { border-color: @accent; box-shadow: 0 0 0 1px @accent; }
+.find entry image { color: @ink_subtle; -gtk-icon-size: 18px; margin-right: 8px; }
+.find entry placeholder { color: @ink_subtle; }
+paned > separator { min-width: 5px; background: transparent; }
+paned > separator:hover { background: alpha(@line_strong, .6); }
+
+/* list */
+.columns { padding: 4px 16px; border-bottom: 1px solid @line; }
+.columns button { min-height: 32px; border-radius: 6px; padding: 0 8px; font-size: 14px; color: @ink_subtle; }
+.columns button box { border-spacing: 4px; }
+.columns button image { -gtk-icon-size: 12px; }
+.columns button:hover { background: @raised; color: @ink; }
+.columns button.sorted { color: @ink; }
+listview { padding: 0 8px 8px; }
+listview > row { min-height: 36px; padding: 0 8px; border: 1px solid transparent; border-radius: 8px; }
+listview > row:hover { background: @raised; }
+listview > row:selected { background: @raised; border-color: @line_strong; }
+.line .name { border-spacing: 10px; }
+.line .expander { min-width: 20px; min-height: 20px; color: @ink_subtle; }
+.line .expander image { -gtk-icon-size: 14px; }
+.line .icon { color: @ink_subtle; -gtk-icon-size: 18px; }
+.line .icon.app { -gtk-icon-size: 22px; }
+.line .cell { font-feature-settings: "tnum"; color: @ink_muted; padding: 2px 8px; border-radius: 6px; }
+.line .quiet { color: @ink_subtle; }
+.line .h1 { background: alpha(@accent, .12); }
+.line .h2 { background: alpha(@accent, .20); }
+.line .h3 { background: alpha(@accent, .28); }
+.line .h4 { background: alpha(@accent, .36); }
+.line .number { font-size: 14px; color: @ink_subtle; }
+.line.section { margin-top: 8px; }
+.line.section .label { font-size: 14px; color: @ink_subtle; }
+
+.empty { color: @ink_subtle; }
+.empty .title { color: @ink; font-weight: 600; }
+
+scrollbar { background: transparent; }
+scrollbar slider { min-width: 6px; min-height: 36px; margin: 3px; border-radius: 3px; background: @line_strong; }
+scrollbar slider:hover { background: @ink_subtle; }
+tooltip { background: @popup; color: @ink; border: 1px solid @line_strong; border-radius: 8px; padding: 6px 10px; font-family: "Inter Variable", "Inter", sans-serif; font-size: 13px; font-weight: 500; }
+
+/* settings */
+.low { padding: 4px 8px 8px; }
+.scrim { background: @shade; }
+.settings { background: @panel; border: 1px solid @line_strong; border-radius: 12px; font-size: 14px; }
+.settings .tabs { background: @canvas; border-right: 1px solid @line; padding: 24px 16px; }
+.settings .tabs button { min-height: 30px; padding: 0 9px; border-radius: 8px; color: @ink_subtle; }
+.settings .tabs button:hover { background: @nav_hover; color: @ink; }
+.settings .tabs button:checked { background: @nav_on; color: @ink; }
+.settings .tabs image { -gtk-icon-size: 18px; }
+.settings .page { padding: 56px 48px 40px; }
+.settings .title { font-size: 24px; letter-spacing: -.4px; margin: 0 14px 28px; }
+.settings .heading { font-size: 16px; margin: 44px 14px 14px; }
+.settings .card { background: @card; border-radius: 10px; padding: 0 14px; }
+.settings .row { min-height: 42px; padding: 10px 0; }
+.settings .row.short { min-height: 28px; padding: 8px 0; }
+.settings .row:not(:first-child) { border-top: 1px solid @line; }
+.settings .name { font-weight: 600; }
+.settings .note { font-size: 13px; color: @ink_subtle; }
+.dropdown > button { min-height: 28px; padding: 0 9px 0 11px; border: 1px solid @line_strong; border-radius: 8px; background: @card; }
+.dropdown > button:hover, .dropdown > button:checked { background: @raised; }
+.dropdown image { -gtk-icon-size: 14px; color: @ink_subtle; }
+popover { font-size: 14px; margin-top: 4px; }
+popover > contents { background: @panel; border: 1px solid @line_strong; border-radius: 12px; padding: 4px; min-width: 160px; }
+popover button { min-height: 32px; padding: 0 8px; border-radius: 8px; }
+popover button:hover, popover button:focus { background: @pressed; outline: none; }
+popover image { -gtk-icon-size: 16px; }

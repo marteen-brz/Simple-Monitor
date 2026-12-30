@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Simple Monitor
+Comment=See and manage what is running on this computer
+Exec=simple-monitor
+Icon=io.github.simplemonitor.SimpleMonitor
+Categories=System;Monitor;
+Keywords=process;cpu;memory;task;manager;monitor;
+StartupNotify=true
+StartupWMClass=io.github.simplemonitor.SimpleMonitor

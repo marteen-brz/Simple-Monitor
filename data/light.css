@@ -1,0 +1,18 @@
+/* Codaro's light colours */
+@define-color canvas #efeff0;
+@define-color panel #f9f9fa;
+@define-color raised #ebebec;
+@define-color pressed #e1e1e2;
+@define-color line #e1e1e2;
+@define-color line_strong #d0d0d2;
+@define-color card #ffffff;
+@define-color ink #1a1a1a;
+@define-color ink_muted #333335;
+@define-color ink_subtle #59595b;
+@define-color nav_hover #e8e8e9;
+@define-color nav_on #e1e1e2;
+@define-color accent #5e6ad2;
+@define-color red #b8261f;
+@define-color amber #a8480b;
+@define-color popup #ffffff;
+@define-color shade rgba(0,0,0,.24);

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/simplemonitor">
+    <file>style.css</file>
+    <file>light.css</file>
+    <file>dark.css</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-processes-symbolic.svg">icons/hicolor/scalable/actions/tm-processes-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-details-symbolic.svg">icons/hicolor/scalable/actions/tm-details-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-energy-symbolic.svg">icons/hicolor/scalable/actions/tm-energy-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-history-symbolic.svg">icons/hicolor/scalable/actions/tm-history-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-users-symbolic.svg">icons/hicolor/scalable/actions/tm-users-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-summary-symbolic.svg">icons/hicolor/scalable/actions/tm-summary-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-cpu-symbolic.svg">icons/hicolor/scalable/actions/tm-cpu-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-memory-symbolic.svg">icons/hicolor/scalable/actions/tm-memory-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-disk-symbolic.svg">icons/hicolor/scalable/actions/tm-disk-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-network-symbolic.svg">icons/hicolor/scalable/actions/tm-network-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-gpu-symbolic.svg">icons/hicolor/scalable/actions/tm-gpu-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-temperature-symbolic.svg">icons/hicolor/scalable/actions/tm-temperature-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-startup-symbolic.svg">icons/hicolor/scalable/actions/tm-startup-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-services-symbolic.svg">icons/hicolor/scalable/actions/tm-services-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-search-symbolic.svg">icons/hicolor/scalable/actions/tm-search-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-sidebar-symbolic.svg">icons/hicolor/scalable/actions/tm-sidebar-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-process-symbolic.svg">icons/hicolor/scalable/actions/tm-process-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-expand-symbolic.svg">icons/hicolor/scalable/actions/tm-expand-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-collapse-symbolic.svg">icons/hicolor/scalable/actions/tm-collapse-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-up-symbolic.svg">icons/hicolor/scalable/actions/tm-up-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-down-symbolic.svg">icons/hicolor/scalable/actions/tm-down-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-close-symbolic.svg">icons/hicolor/scalable/actions/tm-close-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-minimize-symbolic.svg">icons/hicolor/scalable/actions/tm-minimize-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-maximize-symbolic.svg">icons/hicolor/scalable/actions/tm-maximize-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-settings-symbolic.svg">icons/hicolor/scalable/actions/tm-settings-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-theme-symbolic.svg">icons/hicolor/scalable/actions/tm-theme-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-timer-symbolic.svg">icons/hicolor/scalable/actions/tm-timer-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-keyboard-symbolic.svg">icons/hicolor/scalable/actions/tm-keyboard-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/actions/tm-check-symbolic.svg">icons/hicolor/scalable/actions/tm-check-symbolic.svg</file>
+  </gresource>
+</gresources>
